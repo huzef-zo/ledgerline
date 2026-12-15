@@ -1,0 +1,29 @@
+{
+  "name": "Ledgerline",
+  "short_name": "Ledgerline",
+  "description": "Encrypted, offline-first tracker for money and time. All data stays on your device.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0F14",
+  "theme_color": "#0D0F14",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='112'%20fill='%230D0F14'/%3E%3Cpath%20d='M96%20208h320M96%20288h320M96%20368h224'%20fill='none'%20stroke='%23233043'%20stroke-width='18'%20stroke-linecap='round'/%3E%3Cpath%20d='M176%20112v160c0%2044%2032%2072%2076%2072h72'%20fill='none'%20stroke='%232ED598'%20stroke-width='44'%20stroke-linecap='round'/%3E%3Ccircle%20cx='340'%20cy='152'%20r='26'%20fill='%234D7CFE'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='112'%20fill='%230D0F14'/%3E%3Cpath%20d='M96%20208h320M96%20288h320M96%20368h224'%20fill='none'%20stroke='%23233043'%20stroke-width='18'%20stroke-linecap='round'/%3E%3Cpath%20d='M176%20112v160c0%2044%2032%2072%2076%2072h72'%20fill='none'%20stroke='%232ED598'%20stroke-width='44'%20stroke-linecap='round'/%3E%3Ccircle%20cx='340'%20cy='152'%20r='26'%20fill='%234D7CFE'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
